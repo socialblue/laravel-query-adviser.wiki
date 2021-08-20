@@ -25,11 +25,11 @@
 > ]
 > ```
 
-### Start query logging session
+# Start query logging session
 
 1. To start a query log session goto {app_url}/query-adviser/
 2. Press play and open the pages of your app you want to log the queries of
 3. Stop the session and click on the session bar to see all the details.
 
-> #### Session stepper
+> ## Session stepper
 > ![Query Overview](https://github.com/socialblue/laravel-query-adviser/blob/develop/img/stepper.png?raw=true)
